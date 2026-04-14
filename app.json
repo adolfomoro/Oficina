@@ -1,0 +1,12 @@
+{
+    "expo": {
+        "name": "Oficina",
+        "slug": "oficina",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "light",
+        "android": {
+            "package": "com.oficina.app"
+        }
+    }
+}
